@@ -1,0 +1,30 @@
+{
+  "$schema": "../schemas/project.schema.json",
+  "project_id": "p_jsoc",
+  "author": {
+    "id": "500144648"
+  },
+  "entry": "main.lua",
+  "version": "1.0.0",
+  "taptap_publish": {
+    "title": "休闲小游戏",
+    "description": "<game description>",
+    "category": "casual",
+    "screen_orientation": "landscape",
+    "developer_id": 418771,
+    "collection_type": "sce",
+    "trial_note": "<developer's note>",
+    "transparent": false,
+    "app_platforms": "1,2",
+    "app_id": 877173,
+    "miniapp_id": "tapmchziuwuflms5me"
+  },
+  "assets": {
+    "icon": "",
+    "screenshots": [],
+    "promotional_image": ""
+  },
+  "metadata": {
+    "updated_at": "2026-06-26T10:22:14.921Z"
+  }
+}
